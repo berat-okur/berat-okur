@@ -35,6 +35,8 @@
 <p>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 </p>
 
 **Tools**
@@ -84,6 +86,20 @@ A cross-platform desktop CRM for real estate agents, with a smart listing–cust
 - 💬 **WhatsApp drafts**: auto-generates an editable property message for each match and opens it via `wa.me`
 - ⚡ **Performance**: SQLite in WAL mode with indexes, cached `ttk.Treeview` grids for instant page switches
 - 🔄 **Multi-device sync**: runs on Windows and Kali Linux, database kept in sync with Syncthing
+
+### 🖼️ [Görüntü İşleme](https://github.com/berat-okur/GoruntuIsleme)
+Image processing course work in C++ / OpenCV, with CUDA versions for CPU vs. GPU comparison.
+
+<p>
+  <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+</p>
+
+- 🔍 Edge detection (Prewitt, Sobel, LoG) and a **Canny detector written from scratch**
+- ⚡ Histogram equalization, mean and median filters on **CPU and CUDA**
+- 📐 Hough line transform, DFT and frequency-domain filtering, skin and traffic sign detection
+- 🎯 **Stereo matching**: custom block matching, SAD / SSD / ZNCC and Semi-Global Matching
 
 > 🔨 More security-focused projects are on the way. Stay tuned!
 
