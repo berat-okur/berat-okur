@@ -75,9 +75,9 @@ A TCP connect port scanner written from scratch in C for Linux.
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
-- 🔌 Detects **open / closed / filtered** ports through the TCP 3-way handshake
-- ⏱️ Non-blocking sockets with `poll()` timeouts, so filtered ports never hang the scan
-- 🏷️ Service names from `/etc/services`; multithreading and banner grabbing on the roadmap
+- 🔌 Detects **open / closed / filtered** ports by reading why `connect()` failed with `errno`
+- ⏱️ 0.5 s timeout with `setsockopt(SO_SNDTIMEO)`, so filtered ports never hang the scan
+- 🛠️ Built step by step; multithreading and banner grabbing on the roadmap
 
 ### 🏠 [EmlakCRM](https://github.com/berat-okur/EmlakCRM)
 A cross-platform desktop CRM for real estate agents, with a smart listing–customer matching engine and a companion browser extension.
