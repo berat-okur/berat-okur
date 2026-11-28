@@ -87,4 +87,12 @@ A cross-platform desktop CRM for real estate agents, with a smart listing–cust
 
 > 🔨 More security-focused projects are on the way. Stay tuned!
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berat-okur/berat-okur/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/berat-okur/berat-okur/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/berat-okur/berat-okur/output/github-snake.svg" />
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b894,100:0d1117&height=100&section=footer" width="100%" />
