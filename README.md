@@ -59,7 +59,7 @@
 
 ## 🎯 Roadmap
 
-- [x] [Port scanner in C](https://github.com/berat-okur/port-scanner) (v1)
+- [x] [Port scanner in C](https://github.com/berat-okur/port-scanner) (multithreaded, banner grabbing)
 - [ ] Classic ciphers toolkit in C++
 - [ ] Packet sniffer with libpcap
 - [ ] Hash cracker
@@ -68,16 +68,17 @@
 ## 🚀 Projects
 
 ### 🔍 [port-scanner](https://github.com/berat-okur/port-scanner)
-A TCP connect port scanner written from scratch in C for Linux.
+A multithreaded TCP connect port scanner written from scratch in C for Linux.
 
 <p>
-  <img src="https://img.shields.io/badge/C11-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/pthreads-555?style=flat-square" />
 </p>
 
 - 🔌 Detects **open / closed / filtered** ports by reading why `connect()` failed with `errno`
-- ⏱️ 0.5 s timeout with `setsockopt(SO_SNDTIMEO)`, so filtered ports never hang the scan
-- 🛠️ Built step by step; multithreading and banner grabbing on the roadmap
+- ⚡ **Multithreaded** with `pthread`: 10,000 local ports in well under a second
+- 🏷️ Service names and **banner grabbing** to identify what runs on open ports
 
 ### 🏠 [EmlakCRM](https://github.com/berat-okur/EmlakCRM)
 A cross-platform desktop CRM for real estate agents, with a smart listing–customer matching engine and a companion browser extension.
