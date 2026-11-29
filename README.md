@@ -99,6 +99,7 @@ A cross-platform desktop CRM for real estate agents, with a smart listing–cust
 - 💬 **WhatsApp drafts**: auto-generates an editable property message for each match and opens it via `wa.me`
 - ⚡ **Performance**: SQLite in WAL mode with indexes, cached `ttk.Treeview` grids for instant page switches
 - 🔄 **Multi-device sync**: runs on Windows and Kali Linux, database kept in sync with Syncthing
+- 🤖 **Published as an AI agent skill**: the matching engine is live on Agensi as [Real Estate Client Listing Matcher](https://www.agensi.io/skills/real-estate-client-listing-matcher)
 
 ### 🖼️ [Görüntü İşleme](https://github.com/berat-okur/GoruntuIsleme)
 Image processing course work in C++ / OpenCV, with CUDA versions for CPU vs. GPU comparison.
